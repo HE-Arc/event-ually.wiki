@@ -1,3 +1,3 @@
 Welcome to the event-ually wiki!
 
-* [Cahier des Charges](cdc)
+* [Cahier des Charges](Cahier des charges)
