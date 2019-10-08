@@ -16,3 +16,4 @@ L'application est réalisée avec Laravel ainsi que le Framework Vue.js
 * Participer à un événements (favoris)
 * Page de profil utilisateur (image, infos,...)
 * Rappel d'événements (mail)
+* Création d'événement pas le User
