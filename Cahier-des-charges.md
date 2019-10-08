@@ -7,6 +7,7 @@ L'application est réalisée avec Laravel ainsi que le Framework Vue.js
 ## Objectifs principaux
 * Prise en main de Laravel 
 * Prise en main de Vue.js
+* Stockage des données dans une DB
 * Page d'accueil
 * Login
 * Recherche d'événements
