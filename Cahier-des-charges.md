@@ -14,4 +14,4 @@ L'application est réalisée avec Laravel ainsi que le Framework Vue.js
 * Tri d'événements
 * Afficher un événements avec ses détails
 * Participer à un événements (favoris)
-* Page de profil utilisateur
+* Page de profil utilisateur (image, infos,...)
