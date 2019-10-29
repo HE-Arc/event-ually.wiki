@@ -1,6 +1,6 @@
 # Cahier des charges 
 ## But du projet
-Le but du projet est de réalisé une application web permettant la gestion d'événements. Un utilisateur, après avoir créé son compte, peut rechercher, afficher les détails(participant, description,...), participer ou créer des événements. 
+Le but du projet est de réaliser une application web permettant la gestion d'événements. Un utilisateur, après avoir créé son compte, peut rechercher, afficher les détails (participants, description,...), participer ou créer des événements. 
 
 L'application est réalisée avec Laravel ainsi que le Framework Vue.js
 
