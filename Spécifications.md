@@ -1,12 +1,12 @@
 ## Technologies utilisées
 ## Maquette
-![Home](https://user-images.githubusercontent.com/44806692/67745901-a0cc7a80-fa25-11e9-83f3-04f433bfbaa3.png)
+![Home](https://user-images.githubusercontent.com/44806692/67746107-10db0080-fa26-11e9-88f2-f30d93aeb634.png)
 
 ![Sign_up](https://user-images.githubusercontent.com/44806692/67745930-b2158700-fa25-11e9-95fb-b35906be155e.png)
 
-![Connected](https://user-images.githubusercontent.com/44806692/67745845-898d8d00-fa25-11e9-97bc-7d6756cb0f76.png)
+![Connected](https://user-images.githubusercontent.com/44806692/67746106-10db0080-fa26-11e9-93d9-bef3d8b610cf.png)
 
-Si l'utilisateur
+En cliquant sur le bouton "Détail", un affichage exclusif à l'événement sera affiché.
 
 
 ## Architecture de l'application
