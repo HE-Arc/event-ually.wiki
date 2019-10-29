@@ -1,6 +1,6 @@
 ## Technologies utilisées
 ## Maquette
-![Connected](C:\Users\david.dasilva1\Downloads\Connected.png)
+[[C:/HEARC3/DevWeb/Connected.png|Connected Page]]
 ## Architecture de l'application
 ## Use Case
 Déja fait
