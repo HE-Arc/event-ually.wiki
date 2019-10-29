@@ -5,7 +5,6 @@
 ![Sign_up](https://user-images.githubusercontent.com/44806692/67745930-b2158700-fa25-11e9-95fb-b35906be155e.png)
 
 ![Connected](https://user-images.githubusercontent.com/44806692/67746106-10db0080-fa26-11e9-93d9-bef3d8b610cf.png)
-
 En cliquant sur le bouton "Détail", un affichage exclusif à l'événement sera affiché.
 
 
