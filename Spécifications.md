@@ -10,6 +10,6 @@ En cliquant sur le bouton "Détail", un affichage exclusif à l'événement sera
 
 ## Architecture de l'application
 ## Use Case
-
+![image](https://user-images.githubusercontent.com/44806536/67749326-36b7d380-fa2d-11e9-9f04-6803b62d7666.png)
 ## Schéma de base de données
 ![image](https://user-images.githubusercontent.com/44806692/67747418-ef2f4880-fa28-11e9-9d7c-e680f42cc55e.png)
